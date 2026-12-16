@@ -1,0 +1,6 @@
+numpy
+scipy
+psutil
+torch-geometric==2.7.0
+optuna==4.6.0
+scikit-learn
